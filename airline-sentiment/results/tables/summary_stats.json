@@ -1,0 +1,46 @@
+{
+  "raw_rows": 14640,
+  "after_dedup": 14427,
+  "duplicates_removed": 213,
+  "n_airlines": 6,
+  "date_min": "2015-02-16",
+  "date_max": "2015-02-24",
+  "sentiment_counts": {
+    "negative": 9080,
+    "neutral": 3057,
+    "positive": 2290
+  },
+  "sentiment_pct": {
+    "negative": 62.9,
+    "neutral": 21.2,
+    "positive": 15.9
+  },
+  "mean_words": 17.7,
+  "median_words": 19.0,
+  "max_words": 36,
+  "mean_label_confidence": 0.9,
+  "pct_conf_below_0_7": 26.4,
+  "corrupted_late_cancel_tweets": 1408,
+  "split_sizes": {
+    "train": 10098,
+    "val": 2164,
+    "test": 2165
+  },
+  "split_class_pct": {
+    "train": {
+      "negative": 62.9,
+      "neutral": 21.2,
+      "positive": 15.9
+    },
+    "val": {
+      "negative": 62.9,
+      "neutral": 21.2,
+      "positive": 15.9
+    },
+    "test": {
+      "negative": 62.9,
+      "neutral": 21.2,
+      "positive": 15.9
+    }
+  }
+}

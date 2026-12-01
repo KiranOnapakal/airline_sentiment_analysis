@@ -1,0 +1,9 @@
+variant,settings,cv_macro_f1_mean,cv_macro_f1_std,vocabulary_size,mean_tokens,selected
+"A. Minimal: lowercase, tokenize, strip URLs/@mentions/punctuation","{""remove_stopwords"": ""none"", ""lemmatize"": false}",0.7390302322652147,0.008446627817061203,9284,16.166369578134283,False
+B. A + remove full NLTK stop-word list,"{""remove_stopwords"": ""all"", ""lemmatize"": false}",0.7028038958842762,0.004832134593089394,9154,8.457516339869281,False
+"C. A + remove NLTK stop words, keep negations","{""remove_stopwords"": ""keep_negations"", ""lemmatize"": false}",0.7185717245100107,0.005984191134809804,9163,8.98356110120816,False
+D. A + remove light stop-word list,"{""remove_stopwords"": ""light"", ""lemmatize"": false}",0.7405416913571662,0.009077179222172582,9259,12.90631808278867,False
+E. A + POS-aware lemmatization,"{""remove_stopwords"": ""none"", ""lemmatize"": true}",0.7419785979288483,0.005816425081772699,7850,16.166369578134283,True
+F. C + lemmatization (textbook pipeline),"{""remove_stopwords"": ""keep_negations"", ""lemmatize"": true}",0.7186242882044299,0.007935075830340834,7826,8.98356110120816,False
+G. D + lemmatization,"{""remove_stopwords"": ""light"", ""lemmatize"": true}",0.7364409010217368,0.006624247762641655,7850,12.90631808278867,False
+H. Best variant but airline @mentions kept as tokens,"{""remove_stopwords"": ""none"", ""lemmatize"": true, ""remove_mentions"": false}",0.7451897853997843,0.009932643016166838,8526,17.294414735591207,False

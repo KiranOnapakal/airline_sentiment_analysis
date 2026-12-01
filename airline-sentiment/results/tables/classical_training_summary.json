@@ -1,0 +1,50 @@
+{
+  "Naive Bayes (TF-IDF)": {
+    "best_params": {
+      "clf__alpha": "0.3",
+      "clf__fit_prior": "False",
+      "tfidf__min_df": "2",
+      "tfidf__ngram_range": "(1, 2)"
+    },
+    "cv_macro_f1": 0.7251976670231036,
+    "cv_macro_f1_std": 0.00760121486818601,
+    "n_grid_candidates": 40,
+    "fit_seconds": 24.0
+  },
+  "Logistic Regression (TF-IDF)": {
+    "best_params": {
+      "clf__C": "3",
+      "clf__class_weight": "balanced",
+      "tfidf__ngram_range": "(1, 2)"
+    },
+    "cv_macro_f1": 0.7501353384880804,
+    "cv_macro_f1_std": 0.008646815027694462,
+    "n_grid_candidates": 20,
+    "fit_seconds": 33.0
+  },
+  "Linear SVM (word+char TF-IDF)": {
+    "best_params": {
+      "clf__C": "0.2",
+      "clf__class_weight": "balanced",
+      "tfidf__word__ngram_range": "(1, 2)"
+    },
+    "cv_macro_f1": 0.7626297981991527,
+    "cv_macro_f1_std": 0.01175517988071757,
+    "n_grid_candidates": 20,
+    "fit_seconds": 96.7
+  },
+  "Logistic Regression (mean GloVe)": {
+    "best_params": {
+      "clf__C": "0.1",
+      "clf__class_weight": "None"
+    },
+    "cv_macro_f1": 0.7180768853659653,
+    "cv_macro_f1_std": 0.010714405812906556,
+    "n_grid_candidates": 8,
+    "fit_seconds": 15.1
+  },
+  "VADER lexicon (no training)": {
+    "best_params": {},
+    "cv_macro_f1": null
+  }
+}

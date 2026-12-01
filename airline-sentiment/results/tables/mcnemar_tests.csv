@@ -1,0 +1,7 @@
+comparison,best_right_other_wrong,best_wrong_other_right,p_value,significant_0.05
+Linear SVM vs VADER,727,145,7.162640148276751e-94,True
+Linear SVM vs Naive Bayes,145,104,0.011099807431134827,True
+Linear SVM vs LogReg TF-IDF,84,71,0.3351352010832354,False
+Linear SVM vs LogReg GloVe,204,142,0.0010119915847664673,True
+Linear SVM vs BiLSTM,127,121,0.750937251014038,False
+Linear SVM vs Transformer,161,128,0.05960047863029984,False

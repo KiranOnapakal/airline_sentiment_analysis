@@ -1,0 +1,75 @@
+{
+  "vocab_size": 8446,
+  "glove_coverage": 0.9564290788538954,
+  "test_oov_rate": 0.029844420065822278,
+  "models": {
+    "BiLSTM (GloVe)": {
+      "hyperparameters": {
+        "arch": "bilstm",
+        "hidden": 128,
+        "dropout": 0.5,
+        "emb_dropout": 0.25,
+        "lr": 0.001,
+        "weight_decay": 0.0001,
+        "batch": 64,
+        "epochs": 20,
+        "patience": 4,
+        "warmup": 0.0,
+        "max_len": 64,
+        "class_weight": "None",
+        "freeze_embeddings": true
+      },
+      "val_macro_f1": {
+        "class_weight=None, freeze_emb=False": 0.7562454588436821,
+        "class_weight=None, freeze_emb=True": 0.7573728913094455,
+        "class_weight=balanced, freeze_emb=False": 0.7437133361580823,
+        "class_weight=balanced, freeze_emb=True": 0.741383340994776
+      },
+      "epochs_trained": 7,
+      "best_epoch": 3,
+      "trainable_params": 237059,
+      "test_macro_f1_seeds": {
+        "42": 0.7443242417249939,
+        "7": 0.7460942102518541,
+        "2024": 0.7472180392433788
+      },
+      "test_macro_f1_seed_mean": 0.7458788304067423,
+      "test_macro_f1_seed_sd": 0.0014588719538098515
+    },
+    "Transformer (GloVe, from scratch)": {
+      "hyperparameters": {
+        "arch": "transformer",
+        "d_model": 128,
+        "n_heads": 4,
+        "n_layers": 2,
+        "ff": 256,
+        "dropout": 0.2,
+        "lr": 0.0005,
+        "weight_decay": 0.01,
+        "batch": 64,
+        "epochs": 25,
+        "patience": 5,
+        "warmup": 0.1,
+        "max_len": 64,
+        "class_weight": "None",
+        "freeze_embeddings": false
+      },
+      "val_macro_f1": {
+        "class_weight=None, freeze_emb=False": 0.7279701692201944,
+        "class_weight=None, freeze_emb=True": 0.726922202200173,
+        "class_weight=balanced, freeze_emb=False": 0.722605075681798,
+        "class_weight=balanced, freeze_emb=True": 0.7198552402631094
+      },
+      "epochs_trained": 7,
+      "best_epoch": 2,
+      "trainable_params": 1131323,
+      "test_macro_f1_seeds": {
+        "42": 0.7398320079110067,
+        "7": 0.7300769242113611,
+        "2024": 0.7223745968074532
+      },
+      "test_macro_f1_seed_mean": 0.7307611763099403,
+      "test_macro_f1_seed_sd": 0.008748797135059518
+    }
+  }
+}

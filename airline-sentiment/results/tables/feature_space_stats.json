@@ -1,0 +1,6 @@
+{
+  "tfidf_features": 22711,
+  "test_docs": 2165,
+  "mean_nonzero_per_doc": 23.575057736720556,
+  "sparsity_pct": 99.89619542188049
+}

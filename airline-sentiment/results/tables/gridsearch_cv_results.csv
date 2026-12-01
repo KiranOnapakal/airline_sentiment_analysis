@@ -1,0 +1,89 @@
+model,params,mean_test_score,std_test_score,rank_test_score
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.05, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.6184545204705487,0.014249020862662772,25
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.05, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.6505291172202934,0.015962133736960496,19
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.05, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.6219056932650671,0.014291234043436924,24
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.05, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.6788103974102662,0.008748866914562288,16
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.05, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.6843210607109083,0.009855115021932934,14
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.05, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.7124880176973806,0.007254578334494753,5
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.05, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.6868587603607792,0.010773397711080004,13
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.05, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.7157387955493987,0.007741687972386457,3
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.1, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.6121479496424147,0.017816425741856375,27
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.1, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.6153706303399982,0.016189468496298206,26
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.1, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.6230684944212561,0.015866600039211903,23
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.1, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.6725936748259367,0.009917987023991227,17
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.1, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.6921920270076821,0.009145972073494607,12
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.1, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.7061392126338176,0.00749439352794655,6
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.1, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.6955805963608426,0.010478989414065713,11
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.1, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.7231050617673531,0.00746731433384247,2
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.3, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.5643752296083961,0.014466641186894212,32
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.3, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.4903208099279016,0.013342552743723698,36
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.3, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.6073526530909727,0.01606002346756558,28
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.3, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.6310047696855421,0.009374085756017598,22
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.3, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.6976063632891221,0.008663273228828462,10
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.3, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.6340808626928212,0.013812151555542176,20
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.3, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.7044920023781494,0.007124703486151319,8
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.3, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.7251976670231036,0.00760121486818601,1
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.5, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.5139603406142718,0.014365184967080273,34
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.5, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.43115047559899056,0.009908278908986422,38
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.5, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.5817489186863671,0.014422794766391649,29
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.5, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.5721005269898006,0.011796240881583422,30
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.5, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.6829531707807825,0.014964507266973693,15
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.5, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.571994026431143,0.018511235318928128,31
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.5, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.7050219824103532,0.006603118302648396,7
+Naive Bayes (TF-IDF),"{'clf__alpha': 0.5, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.7126577131687355,0.00817663372933478,4
+Naive Bayes (TF-IDF),"{'clf__alpha': 1.0, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.4251232515510842,0.012974001131859416,39
+Naive Bayes (TF-IDF),"{'clf__alpha': 1.0, 'clf__fit_prior': True, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.3645201488314841,0.00329757673740463,40
+Naive Bayes (TF-IDF),"{'clf__alpha': 1.0, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.5153683398249556,0.014527155911934181,33
+Naive Bayes (TF-IDF),"{'clf__alpha': 1.0, 'clf__fit_prior': True, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.4654428987137457,0.010098317613846093,37
+Naive Bayes (TF-IDF),"{'clf__alpha': 1.0, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 1)}",0.632274364187104,0.017122526616839225,21
+Naive Bayes (TF-IDF),"{'clf__alpha': 1.0, 'clf__fit_prior': False, 'tfidf__min_df': 1, 'tfidf__ngram_range': (1, 2)}",0.49917350602020516,0.010355965959963478,35
+Naive Bayes (TF-IDF),"{'clf__alpha': 1.0, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 1)}",0.702211194845817,0.00893451166533362,9
+Naive Bayes (TF-IDF),"{'clf__alpha': 1.0, 'clf__fit_prior': False, 'tfidf__min_df': 2, 'tfidf__ngram_range': (1, 2)}",0.653522544340517,0.011537400347354745,18
+Logistic Regression (TF-IDF),"{'clf__C': 1, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 1)}",0.7242137451817661,0.010576739840000746,14
+Logistic Regression (TF-IDF),"{'clf__C': 1, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 2)}",0.7123775061012511,0.01108746002407166,17
+Logistic Regression (TF-IDF),"{'clf__C': 1, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 1)}",0.7311885363519577,0.004075101072677312,10
+Logistic Regression (TF-IDF),"{'clf__C': 1, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 2)}",0.7486673960190424,0.008872261885107646,2
+Logistic Regression (TF-IDF),"{'clf__C': 3, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 1)}",0.7312063423988777,0.009972918129973099,9
+Logistic Regression (TF-IDF),"{'clf__C': 3, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 2)}",0.7333205295025036,0.010695348314573952,8
+Logistic Regression (TF-IDF),"{'clf__C': 3, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 1)}",0.7250729945584653,0.00645631813032147,13
+Logistic Regression (TF-IDF),"{'clf__C': 3, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 2)}",0.7501353384880804,0.008646815027694462,1
+Logistic Regression (TF-IDF),"{'clf__C': 5, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 1)}",0.7270871422412116,0.00800780170466919,12
+Logistic Regression (TF-IDF),"{'clf__C': 5, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 2)}",0.7364413288549833,0.011842436457744632,5
+Logistic Regression (TF-IDF),"{'clf__C': 5, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 1)}",0.7169641286041462,0.008406579182471731,16
+Logistic Regression (TF-IDF),"{'clf__C': 5, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 2)}",0.7481771729151385,0.00851575575932498,3
+Logistic Regression (TF-IDF),"{'clf__C': 10, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 1)}",0.719090089043775,0.00819911758804772,15
+Logistic Regression (TF-IDF),"{'clf__C': 10, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 2)}",0.7359891060878351,0.011831749735315877,7
+Logistic Regression (TF-IDF),"{'clf__C': 10, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 1)}",0.7081359842687212,0.00953866098717079,19
+Logistic Regression (TF-IDF),"{'clf__C': 10, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 2)}",0.743028988098535,0.008001371273222896,4
+Logistic Regression (TF-IDF),"{'clf__C': 20, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 1)}",0.7105127159693473,0.008109557007260154,18
+Logistic Regression (TF-IDF),"{'clf__C': 20, 'clf__class_weight': None, 'tfidf__ngram_range': (1, 2)}",0.7302083309100295,0.012289710582976369,11
+Logistic Regression (TF-IDF),"{'clf__C': 20, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 1)}",0.6991157430832236,0.008102763193707853,20
+Logistic Regression (TF-IDF),"{'clf__C': 20, 'clf__class_weight': 'balanced', 'tfidf__ngram_range': (1, 2)}",0.7363893057427111,0.008291581397481526,6
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.05, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 1)}",0.7162272264848544,0.014335376474405932,19
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.05, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 2)}",0.7126057586875639,0.016711756567557676,20
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.05, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 1)}",0.7526805437851555,0.007016083481593659,6
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.05, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 2)}",0.760415227150647,0.010001460785861978,3
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.1, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 1)}",0.7357903475045079,0.011665409262383826,15
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.1, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 2)}",0.7400846041457174,0.012320440228847051,12
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.1, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 1)}",0.7547809590931409,0.008413950049996746,4
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.1, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 2)}",0.761781370631917,0.007774454639284693,2
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.2, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 1)}",0.7379910782657434,0.01355910728973297,13
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.2, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 2)}",0.7479988324231508,0.01052224217747861,8
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.2, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 1)}",0.7456108605992838,0.010486742536810825,10
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.2, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 2)}",0.7626297981991527,0.01175517988071757,1
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.5, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 1)}",0.7352999319265046,0.013799537294059404,16
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.5, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 2)}",0.7480903739790803,0.011013275441094057,7
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.5, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 1)}",0.7363485447677861,0.009912482456143845,14
+Linear SVM (word+char TF-IDF),"{'clf__C': 0.5, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 2)}",0.7539864194852937,0.012095581543300192,5
+Linear SVM (word+char TF-IDF),"{'clf__C': 1.0, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 1)}",0.7261387376514203,0.010968599591168362,17
+Linear SVM (word+char TF-IDF),"{'clf__C': 1.0, 'clf__class_weight': None, 'tfidf__word__ngram_range': (1, 2)}",0.7445994092138382,0.009999228670429261,11
+Linear SVM (word+char TF-IDF),"{'clf__C': 1.0, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 1)}",0.7260913586417608,0.007845767943927991,18
+Linear SVM (word+char TF-IDF),"{'clf__C': 1.0, 'clf__class_weight': 'balanced', 'tfidf__word__ngram_range': (1, 2)}",0.746824020696864,0.011787461832516676,9
+Logistic Regression (mean GloVe),"{'clf__C': 0.01, 'clf__class_weight': None}",0.7162406017701213,0.011031099443683658,4
+Logistic Regression (mean GloVe),"{'clf__C': 0.01, 'clf__class_weight': 'balanced'}",0.7082371443574753,0.002768833543712054,5
+Logistic Regression (mean GloVe),"{'clf__C': 0.1, 'clf__class_weight': None}",0.7180768853659653,0.010714405812906556,1
+Logistic Regression (mean GloVe),"{'clf__C': 0.1, 'clf__class_weight': 'balanced'}",0.7044705153179825,0.005668457132369369,6
+Logistic Regression (mean GloVe),"{'clf__C': 1, 'clf__class_weight': None}",0.7174218472173712,0.012380212928685663,3
+Logistic Regression (mean GloVe),"{'clf__C': 1, 'clf__class_weight': 'balanced'}",0.7040686332291411,0.006285751260580431,7
+Logistic Regression (mean GloVe),"{'clf__C': 10, 'clf__class_weight': None}",0.7177379903099592,0.01223179020010527,2
+Logistic Regression (mean GloVe),"{'clf__C': 10, 'clf__class_weight': 'balanced'}",0.7039295071674453,0.00636005401342194,8

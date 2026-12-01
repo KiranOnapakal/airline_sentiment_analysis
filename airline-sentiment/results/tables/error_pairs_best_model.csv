@@ -1,0 +1,7 @@
+airline_sentiment,predicted,count
+neutral,negative,121
+negative,neutral,114
+neutral,positive,48
+positive,negative,45
+negative,positive,41
+positive,neutral,34

@@ -1,0 +1,7 @@
+{
+  "variant": "E. A + POS-aware lemmatization",
+  "settings": {
+    "remove_stopwords": "none",
+    "lemmatize": true
+  }
+}

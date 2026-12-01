@@ -1,0 +1,67 @@
+{
+  "best_model": "Linear SVM (word+char TF-IDF)",
+  "best_probabilistic_model": "Linear SVM (word+char TF-IDF)",
+  "best_metrics": {
+    "accuracy": 0.8138568129330254,
+    "acc_ci_low": 0.7972286374133949,
+    "acc_ci_high": 0.8304965357967666,
+    "macro_precision": 0.7632616318047867,
+    "macro_recall": 0.7627846285110286,
+    "macro_f1": 0.7628482130283069,
+    "f1_ci_low": 0.7411839014737844,
+    "f1_ci_high": 0.7830345707138971,
+    "weighted_f1": 0.8129968854863946,
+    "roc_auc_macro_ovr": 0.9233733014805656,
+    "avg_precision_macro": 0.8319240384126964
+  },
+  "triage": [
+    {
+      "model": "Linear SVM (word+char TF-IDF)",
+      "target_precision": 0.9,
+      "threshold": 0.4349153869654967,
+      "precision": 0.9000768639508071,
+      "recall": 0.8597650513950074,
+      "share_of_all_tweets_flagged": 0.6009237875288683
+    },
+    {
+      "model": "Linear SVM (word+char TF-IDF)",
+      "target_precision": 0.95,
+      "threshold": 0.5565852606796073,
+      "precision": 0.9502439024390243,
+      "recall": 0.7151248164464024,
+      "share_of_all_tweets_flagged": 0.47344110854503463
+    }
+  ],
+  "error_pairs": [
+    {
+      "airline_sentiment": "neutral",
+      "predicted": "negative",
+      "count": 121
+    },
+    {
+      "airline_sentiment": "negative",
+      "predicted": "neutral",
+      "count": 114
+    },
+    {
+      "airline_sentiment": "neutral",
+      "predicted": "positive",
+      "count": 48
+    },
+    {
+      "airline_sentiment": "positive",
+      "predicted": "negative",
+      "count": 45
+    },
+    {
+      "airline_sentiment": "negative",
+      "predicted": "positive",
+      "count": 41
+    },
+    {
+      "airline_sentiment": "positive",
+      "predicted": "neutral",
+      "count": 34
+    }
+  ]
+}
